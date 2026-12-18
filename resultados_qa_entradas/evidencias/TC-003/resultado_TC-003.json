@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-003",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-001",
+    "observacion":  "Aforo 0 rechaza venta",
+    "simulado":  true
+}

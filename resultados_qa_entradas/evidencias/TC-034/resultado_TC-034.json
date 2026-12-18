@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-034",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-010",
+    "observacion":  "CSV con 0 filas valido",
+    "simulado":  true
+}

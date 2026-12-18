@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-009",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-003",
+    "observacion":  "Usuario desactivado no ingresa",
+    "simulado":  true
+}

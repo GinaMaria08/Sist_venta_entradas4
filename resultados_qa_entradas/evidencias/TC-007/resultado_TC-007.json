@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-007",
+    "defecto":  "D-03",
+    "estado":  "Failed",
+    "hu":  "HU-002",
+    "observacion":  "10% se acumulo con 2x3",
+    "simulado":  true
+}

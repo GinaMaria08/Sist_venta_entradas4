@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-018",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-005",
+    "observacion":  "Promo desactivada no aplica a nueva venta",
+    "simulado":  true
+}

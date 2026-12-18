@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-032",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-009",
+    "observacion":  "Bruto/descuento/neto consistentes",
+    "simulado":  true
+}

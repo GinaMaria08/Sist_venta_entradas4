@@ -1,0 +1,10 @@
+﻿{
+    "detalle":  "total=100 promo=PR-924FE2AB",
+    "sistema":  "ticketpro/ (backend REST PowerShell + frontend HTML/CSS/JS)",
+    "fecha":  "2026-12-17",
+    "tipoEjecucion":  "Real, no simulada",
+    "entorno":  "REAL - http://localhost:8080/",
+    "caso":  "TC-006",
+    "descripcion":  "Promo fuera de vigencia no aplica",
+    "estado":  "Passed"
+}

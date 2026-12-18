@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-042",
+    "defecto":  "D-04",
+    "estado":  "Failed",
+    "hu":  "HU-004/006",
+    "observacion":  "Reintento HTTP duplico confirmacion",
+    "simulado":  true
+}

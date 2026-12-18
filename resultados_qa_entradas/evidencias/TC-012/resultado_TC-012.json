@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-012",
+    "defecto":  "D-02",
+    "estado":  "Failed",
+    "hu":  "HU-004",
+    "observacion":  "Conflicto SUP-03 no controlado en backend",
+    "simulado":  true
+}

@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-015",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-005",
+    "observacion":  "Nombres vacios bloquean avance",
+    "simulado":  true
+}

@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-033",
+    "defecto":  "D-07",
+    "estado":  "Failed",
+    "hu":  "HU-009",
+    "observacion":  "Anulacion no genero reverso en reporte",
+    "simulado":  true
+}

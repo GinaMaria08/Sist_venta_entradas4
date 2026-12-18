@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-029",
+    "defecto":  "D-06",
+    "estado":  "Failed",
+    "hu":  "HU-008",
+    "observacion":  "Fallo de envio no cambio estado",
+    "simulado":  true
+}

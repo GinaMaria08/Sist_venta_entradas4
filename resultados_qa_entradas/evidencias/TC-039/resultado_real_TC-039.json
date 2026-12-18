@@ -1,0 +1,10 @@
+﻿{
+    "detalle":  "HTTP 403",
+    "sistema":  "ticketpro/ (backend REST PowerShell + frontend HTML/CSS/JS)",
+    "fecha":  "2026-12-17",
+    "tipoEjecucion":  "Real, no simulada",
+    "entorno":  "REAL - http://localhost:8080/",
+    "caso":  "TC-039",
+    "descripcion":  "Ejecutivo no anula",
+    "estado":  "Passed"
+}

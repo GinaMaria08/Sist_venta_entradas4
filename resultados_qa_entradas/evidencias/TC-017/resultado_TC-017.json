@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-017",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-005",
+    "observacion":  "Redondeo 10.05 consistente",
+    "simulado":  true
+}

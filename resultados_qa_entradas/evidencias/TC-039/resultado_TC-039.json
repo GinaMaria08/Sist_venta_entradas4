@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-039",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-012",
+    "observacion":  "Ejecutivo no puede anular",
+    "simulado":  true
+}

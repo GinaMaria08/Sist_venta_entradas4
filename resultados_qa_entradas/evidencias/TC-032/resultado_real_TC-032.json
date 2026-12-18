@@ -1,0 +1,10 @@
+﻿{
+    "detalle":  "neto=500",
+    "sistema":  "ticketpro/ (backend REST PowerShell + frontend HTML/CSS/JS)",
+    "fecha":  "2026-12-17",
+    "tipoEjecucion":  "Real, no simulada",
+    "entorno":  "REAL - http://localhost:8080/",
+    "caso":  "TC-032",
+    "descripcion":  "Reporte bruto/descuento/neto",
+    "estado":  "Passed"
+}

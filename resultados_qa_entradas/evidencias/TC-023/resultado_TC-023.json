@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-023",
+    "defecto":  "D-04",
+    "estado":  "Failed",
+    "hu":  "HU-006",
+    "observacion":  "Doble clic genero dos ventas",
+    "simulado":  true
+}

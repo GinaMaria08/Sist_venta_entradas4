@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-001",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-001",
+    "observacion":  "Alta de evento y auditoria correctas",
+    "simulado":  true
+}

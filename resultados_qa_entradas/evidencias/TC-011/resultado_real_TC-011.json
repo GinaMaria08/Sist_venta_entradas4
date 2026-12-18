@@ -1,0 +1,10 @@
+﻿{
+    "detalle":  "A=200 B=409",
+    "sistema":  "ticketpro/ (backend REST PowerShell + frontend HTML/CSS/JS)",
+    "fecha":  "2026-12-17",
+    "tipoEjecucion":  "Real, no simulada",
+    "entorno":  "REAL - http://localhost:8080/",
+    "caso":  "TC-011",
+    "descripcion":  "Solo una venta se confirma",
+    "estado":  "Passed"
+}

@@ -1,0 +1,10 @@
+﻿{
+    "detalle":  "fallo=502 pdf=True",
+    "sistema":  "ticketpro/ (backend REST PowerShell + frontend HTML/CSS/JS)",
+    "fecha":  "2026-12-17",
+    "tipoEjecucion":  "Real, no simulada",
+    "entorno":  "REAL - http://localhost:8080/",
+    "caso":  "TC-044",
+    "descripcion":  "PDF alternativo tras fallo",
+    "estado":  "Passed"
+}

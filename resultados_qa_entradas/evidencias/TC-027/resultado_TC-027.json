@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-027",
+    "defecto":  "D-05",
+    "estado":  "Failed",
+    "hu":  "HU-007",
+    "observacion":  "Reintento genero codigo duplicado",
+    "simulado":  true
+}

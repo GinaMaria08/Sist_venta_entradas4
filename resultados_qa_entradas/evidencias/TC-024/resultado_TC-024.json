@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-024",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-006",
+    "observacion":  "Sin pago validado no emite ticket",
+    "simulado":  true
+}

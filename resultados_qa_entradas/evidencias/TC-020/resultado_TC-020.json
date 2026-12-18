@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-020",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-006",
+    "observacion":  "Pago total-0.01 rechazado",
+    "simulado":  true
+}

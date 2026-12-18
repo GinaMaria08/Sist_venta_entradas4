@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-008",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-002",
+    "observacion":  "2x3 con 7 entradas: cobra 5",
+    "simulado":  true
+}

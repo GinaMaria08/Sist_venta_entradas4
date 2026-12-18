@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-004",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-001",
+    "observacion":  "Reduccion de aforo por debajo de vendidos bloqueada",
+    "simulado":  true
+}

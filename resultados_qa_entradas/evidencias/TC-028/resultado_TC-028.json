@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-028",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-008",
+    "observacion":  "Envio WhatsApp exitoso registrado",
+    "simulado":  true
+}

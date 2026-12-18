@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-002",
+    "defecto":  "D-01",
+    "estado":  "Failed",
+    "hu":  "HU-001",
+    "observacion":  "Ejecutivo pudo crear evento (RBAC backend)",
+    "simulado":  true
+}

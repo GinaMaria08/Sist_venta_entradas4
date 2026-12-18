@@ -1,0 +1,185 @@
+﻿{
+    "audit":  [
+
+              ],
+    "promos":  [
+                   {
+                       "id":  "PR-001",
+                       "scope":  "EV-001",
+                       "value":  80,
+                       "active":  true,
+                       "type":  "preventa",
+                       "start":  "2026-12-01",
+                       "end":  "2026-12-31"
+                   },
+                   {
+                       "id":  "PR-002",
+                       "scope":  "EV-001",
+                       "value":  10,
+                       "active":  true,
+                       "type":  "descuento",
+                       "start":  "2026-12-01",
+                       "end":  "2026-12-31"
+                   },
+                   {
+                       "id":  "PR-003",
+                       "scope":  "EV-001",
+                       "value":  0,
+                       "active":  true,
+                       "type":  "2x3",
+                       "start":  "2026-12-01",
+                       "end":  "2026-12-31"
+                   }
+               ],
+    "tickets":  [
+
+                ],
+    "users":  [
+                  {
+                      "active":  true,
+                      "role":  "Administrador",
+                      "user":  "admin",
+                      "id":  "U-1",
+                      "password":  "admin123"
+                  },
+                  {
+                      "active":  true,
+                      "role":  "Ejecutivo de venta",
+                      "user":  "exec",
+                      "id":  "U-2",
+                      "password":  "exec123"
+                  },
+                  {
+                      "active":  true,
+                      "role":  "Operador de puerta",
+                      "user":  "puerta",
+                      "id":  "U-3",
+                      "password":  "puerta123"
+                  }
+              ],
+    "functions":  [
+                      {
+                          "id":  "FN-001",
+                          "aforo":  10,
+                          "date":  "2026-12-20",
+                          "eventId":  "EV-001",
+                          "mode":  "Asientos numerados",
+                          "time":  "20:00",
+                          "status":  "Activa"
+                      }
+                  ],
+    "seats":  [
+                  {
+                      "id":  "AS-1",
+                      "saleId":  null,
+                      "code":  "A1",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-2",
+                      "saleId":  null,
+                      "code":  "A2",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-3",
+                      "saleId":  null,
+                      "code":  "A3",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-4",
+                      "saleId":  null,
+                      "code":  "A4",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-5",
+                      "saleId":  null,
+                      "code":  "A5",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-6",
+                      "saleId":  null,
+                      "code":  "A6",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-7",
+                      "saleId":  null,
+                      "code":  "A7",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-8",
+                      "saleId":  null,
+                      "code":  "A8",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-9",
+                      "saleId":  null,
+                      "code":  "A9",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  },
+                  {
+                      "id":  "AS-10",
+                      "saleId":  null,
+                      "code":  "A10",
+                      "functionId":  "FN-001",
+                      "price":  100,
+                      "status":  "Disponible",
+                      "zone":  "Platea"
+                  }
+              ],
+    "events":  [
+                   {
+                       "id":  "EV-001",
+                       "name":  "Concierto TicketPro",
+                       "createdAt":  "2026-12-17T23:23:53",
+                       "description":  "Gira 2026",
+                       "local":  "Teatro Principal",
+                       "status":  "Publicado"
+                   }
+               ],
+    "idempotency":  {
+
+                    },
+    "tokens":  {
+                   "2db73702942846ac817c26f98c2d13a5":  {
+                                                            "userId":  "U-2",
+                                                            "role":  "Ejecutivo de venta"
+                                                        }
+               },
+    "sales":  [
+
+              ]
+}

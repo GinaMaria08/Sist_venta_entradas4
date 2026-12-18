@@ -1,0 +1,8 @@
+﻿{
+    "id":  "TC-006",
+    "defecto":  "",
+    "estado":  "Passed",
+    "hu":  "HU-002",
+    "observacion":  "Limites inicio/fin de vigencia correctos",
+    "simulado":  true
+}
